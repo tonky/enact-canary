@@ -1,1 +1,1 @@
-VALUE_A = 1
+VALUE_A = 2
