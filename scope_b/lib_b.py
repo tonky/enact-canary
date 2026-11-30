@@ -1,2 +1,1 @@
-CANARY_FAIL_ATTEMPT1 = False
-# primer
+CANARY_FAIL_ATTEMPT1 = True

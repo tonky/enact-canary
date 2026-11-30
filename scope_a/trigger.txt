@@ -1,1 +1,1 @@
-initial
+trigger idle_auto_shard
