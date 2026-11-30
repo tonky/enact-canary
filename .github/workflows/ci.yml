@@ -1168,14 +1168,14 @@ jobs:
         ENACT_GATE_DETECT_RESULT: ${{ needs.detect.result }}
         ENACT_GATE_EMPTY_PLAN: ${{ needs.detect.outputs.empty_plan }}
         ENACT_GATE_EXPECTED: ${{ needs.detect.outputs.gate_expected }}
-        ENACT_GATE_EXPECTED_RECORDERS: "[]"
+        ENACT_GATE_EXPECTED_RECORDERS: "[\"enact-trace\"]"
         ENACT_GATE_HEAD_REPOSITORY_ID: ${{ github.event.pull_request.head.repo.id || github.repository_id }}
         ENACT_GATE_HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         ENACT_GATE_NON_RECORDING_SCOPES: "[]"
         ENACT_GATE_PACKED_MEMBERS: ${{ needs.detect.outputs.gate_packed_members }}
         ENACT_GATE_REPOSITORY_ID: ${{ github.repository_id }}
         ENACT_GATE_REQUIRE_FOOTPRINTS: ${{ (github.event_name == 'push' && github.ref_name == github.event.repository.default_branch || github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref != github.event.repository.default_branch || github.event_name == 'workflow_dispatch' && inputs.warm_reach == 'true' && inputs.control_pin_required != 'true' && github.ref_name == github.event.repository.default_branch) && 'true' || 'false' }}
-        ENACT_GATE_SCOPE_RECORDERS: "{}"
+        ENACT_GATE_SCOPE_RECORDERS: "{\"scope_a\":[\"enact-trace\"],\"scope_a-test\":[\"enact-trace\"],\"scope_b\":[\"enact-trace\"],\"scope_b-test\":[\"enact-trace\"],\"scope_c\":[\"enact-trace\"],\"scope_c-test\":[\"enact-trace\"]}"
         ENACT_GATE_STAGE_0_RESULT: ${{ needs.test.result }}
         GH_TOKEN: ${{ github.token }}
     - name: Upload Gate Attestation
