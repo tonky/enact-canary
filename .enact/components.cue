@@ -11,6 +11,7 @@ pipeline: schema.#Pipeline & {
 		}
 		scope_a: {
 			name:       "scope_a"
+			recorder:   "trace"
 			root:       "scope_a"
 			depends_on: ["root"]
 			target_scope: {
@@ -29,6 +30,7 @@ pipeline: schema.#Pipeline & {
 		}
 		scope_b: {
 			name:       "scope_b"
+			recorder:   "trace"
 			root:       "scope_b"
 			depends_on: ["root"]
 			target_scope: {
@@ -46,6 +48,7 @@ pipeline: schema.#Pipeline & {
 		}
 		scope_c: {
 			name:       "scope_c"
+			recorder:   "trace"
 			root:       "scope_c"
 			depends_on: ["root"]
 			target_scope: {
